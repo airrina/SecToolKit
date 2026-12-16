@@ -1,6 +1,6 @@
 import argparse
 
-def main():
+def main(args=None):
     parser = argparse.ArgumentParser(
         prog ="sectoolkit",
         description ="Python Security Tool Kit CLI"
@@ -12,7 +12,7 @@ def main():
 
     )
 
-    parser.parse_args()
+    parser.parse_args(args)
 
 if __name__ == "__main__":
     main()
