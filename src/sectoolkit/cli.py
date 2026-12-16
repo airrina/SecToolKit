@@ -11,8 +11,23 @@ def main(args=None):
         version="%(prog)s 0.1.0"
 
     )
-    parser.parse_args(args)
-    parser.print_help()
+
+    subparsers =parser.add_subparsers(
+        dest="command",
+    )
+    http_parser = subparsers.add_parser(
+        "http",
+    )
+    http_parser.add_argument(
+        "--target",
+        required=True,
+        help="URL to scan"
+    )
+    argv = parser.parse_args(args)
+    if argv.command == "http":
+        print(argv.target)
+    else:
+        parser.print_help()
 
 
 
