@@ -11,8 +11,11 @@ def main(args=None):
         version="%(prog)s 0.1.0"
 
     )
-
     parser.parse_args(args)
+    parser.print_help()
+
+
 
 if __name__ == "__main__":
     main()
+    
